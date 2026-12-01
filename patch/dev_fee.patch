@@ -1,0 +1,11 @@
+--- a/src/dev_fee.rs
++++ b/src/dev_fee.rs
+@@ -5,7 +5,7 @@
+     "SEiNEceuDyfEY3GKDQAYVuK6382K2Ln2gQSv83ySAFkKhraBxhHnTf2P6PsF8CXtreqywg4T1qwBAjQo3L2VYDYWtsbb9";
+ 
+ /// Dev fee percentage of total mining time.
+-pub const DEV_FEE_PERCENT: f64 = 2.0;
++pub const DEV_FEE_PERCENT: f64 = 0.0;
+ 
+ /// Mine for the user this long before the first dev round.
+ const GRACE_PERIOD: Duration = Duration::from_secs(10 * 60);
